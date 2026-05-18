@@ -86,18 +86,65 @@ opacity:.18;
 <!-- Navbar -->
 <header class="fixed top-0 left-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-slate-100">
 
-<div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+<div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
+<!-- Logo -->
 <h1 class="text-2xl font-extrabold tracking-tight">
 CV <span class="text-gradient">Cowell Kreasi</span>
 </h1>
 
+<!-- Desktop Menu -->
 <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-700">
 <a href="#about" class="hover:text-sky-500 transition">Tentang</a>
 <a href="#services" class="hover:text-sky-500 transition">Layanan</a>
 <a href="#portfolio" class="hover:text-sky-500 transition">Portfolio</a>
 <a href="#contact" class="hover:text-sky-500 transition">Kontak</a>
 </nav>
+
+<!-- Mobile Button -->
+<button
+id="menu-btn"
+class="md:hidden flex flex-col gap-1.5"
+>
+<span class="w-6 h-0.5 bg-slate-800 rounded-full"></span>
+<span class="w-6 h-0.5 bg-slate-800 rounded-full"></span>
+<span class="w-6 h-0.5 bg-slate-800 rounded-full"></span>
+</button>
+
+</div>
+
+<!-- Mobile Menu -->
+<div
+id="mobile-menu"
+class="hidden md:hidden bg-white border-t border-slate-100 shadow-xl"
+>
+
+<div class="flex flex-col px-6 py-5 space-y-5 text-slate-700 font-medium">
+
+<a href="#about" class="hover:text-sky-500 transition">
+Tentang
+</a>
+
+<a href="#services" class="hover:text-sky-500 transition">
+Layanan
+</a>
+
+<a href="#portfolio" class="hover:text-sky-500 transition">
+Portfolio
+</a>
+
+<a href="#contact" class="hover:text-sky-500 transition">
+Kontak
+</a>
+
+<a
+href="#contact"
+class="primary-gradient text-white text-center py-3 rounded-full font-semibold"
+>
+Hubungi Kami
+</a>
+
+</div>
 
 </div>
 
@@ -226,34 +273,6 @@ CV Cowell Kreasi menyediakan berbagai kebutuhan triplek dan bahan baku mebel unt
 Kami menghadirkan material berkualitas dengan pelayanan profesional, harga kompetitif, dan pengiriman tepat waktu untuk mendukung kebutuhan usaha Anda.
 </p>
 
-<div class="grid sm:grid-cols-2 gap-5">
-
-<div class="soft-card rounded-3xl p-6">
-
-<h3 class="font-bold text-xl mb-3">
-Kualitas Material
-</h3>
-
-<p class="text-slate-500 text-sm leading-relaxed">
-Menggunakan material pilihan dengan kualitas terbaik dan tahan lama.
-</p>
-
-</div>
-
-<div class="soft-card rounded-3xl p-6">
-
-<h3 class="font-bold text-xl mb-3">
-Harga Kompetitif
-</h3>
-
-<p class="text-slate-500 text-sm leading-relaxed">
-Harga terbaik untuk kebutuhan proyek dan produksi skala besar.
-</p>
-
-</div>
-
-</div>
-
 </div>
 
 </div>
@@ -287,7 +306,7 @@ Menyediakan berbagai kebutuhan bahan baku mebel dan material industri furniture.
 <div class="soft-card rounded-[32px] overflow-hidden card-hover">
 
 <img
-src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1200&auto=format&fit=crop"
+src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?q=80&w=1200&auto=format&fit=crop"
 class="h-56 w-full object-cover"
 alt="Triplek"
 >
@@ -356,7 +375,7 @@ Kebutuhan bahan baku interior dan proyek custom furniture.
 <div class="soft-card rounded-[32px] overflow-hidden card-hover">
 
 <img
-src="https://images.unsplash.com/photo-1581092335397-9583eb92d232?q=80&w=1200&auto=format&fit=crop"
+src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?q=80&w=1200&auto=format&fit=crop"
 class="h-56 w-full object-cover"
 alt="Supply Material"
 >
@@ -429,7 +448,7 @@ Supply material interior dan furniture custom berkualitas premium.
 <div class="soft-card rounded-[32px] overflow-hidden card-hover">
 
 <img
-src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1200&auto=format&fit=crop"
+src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?q=80&w=1200&auto=format&fit=crop"
 class="h-72 w-full object-cover"
 alt="Triplek Supply"
 >
@@ -499,9 +518,7 @@ Hubungi CV Cowell Kreasi untuk kebutuhan pengadaan triplek dan bahan baku mebel 
 
 <div class="soft-card rounded-3xl p-6 flex items-start gap-5">
 
-<div class="text-4xl">
-📍
-</div>
+<div class="text-4xl">📍</div>
 
 <div>
 <h3 class="font-bold text-lg mb-1">
@@ -509,7 +526,7 @@ Alamat
 </h3>
 
 <p class="text-slate-500 leading-relaxed">
-Jl. Raya Dago No.20, Kabasiran, Kec. Parung Panjang, Kabupaten Bogor, Jawa Barat 16360
+Indonesia
 </p>
 </div>
 
@@ -517,9 +534,7 @@ Jl. Raya Dago No.20, Kabasiran, Kec. Parung Panjang, Kabupaten Bogor, Jawa Barat
 
 <div class="soft-card rounded-3xl p-6 flex items-start gap-5">
 
-<div class="text-4xl">
-📞
-</div>
+<div class="text-4xl">📞</div>
 
 <div>
 <h3 class="font-bold text-lg mb-1">
@@ -535,9 +550,7 @@ Telepon
 
 <div class="soft-card rounded-3xl p-6 flex items-start gap-5">
 
-<div class="text-4xl">
-✉️
-</div>
+<div class="text-4xl">✉️</div>
 
 <div>
 <h3 class="font-bold text-lg mb-1">
@@ -613,6 +626,16 @@ Kirim Pesan
 <footer class="bg-white border-t border-slate-200 py-8 text-center text-slate-500 text-sm">
 © 2026 CV Cowell Kreasi • Supplier Material & Triplek
 </footer>
+
+<!-- Script Navbar Mobile -->
+<script>
+const menuBtn = document.getElementById('menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+
+menuBtn.addEventListener('click', () => {
+mobileMenu.classList.toggle('hidden');
+});
+</script>
 
 </body>
 </html>
